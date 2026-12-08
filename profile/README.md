@@ -2,8 +2,8 @@
   <img src="https://raw.githubusercontent.com/Folio-Solutions/.github/main/assets/folio-finance.png" alt="Folio Finance" width="220">
 </p>
 
-## Folio Finance
+## Software for fund administration
 
-Folio Solutions is building a platform for fund operators to manage fund shares on Solana.
+Folio Finance develops software for fund administrators and transfer agents serving Luxembourg investment funds. Our focus is the day-to-day administration of tokenised share classes, from investor subscriptions and redemptions to the upkeep of the shareholder register.
 
-The MVP is in development. It focuses on keeping a register of shareholdings and recording each issuance and redemption, so an operator can trace how an investor’s balance changed over time.
+We link each change in an investor’s holdings to the order, cash movement and dealing price behind it. This gives administrators a clear record to reconcile at the end of each dealing day.
